@@ -1,8 +1,10 @@
 # krdpilot WebUI deployments
 
-This repository contains only the built static WebUI files (no firmware, bootloader, or main project source).
+This repository contains only the built static WebUI and its communication protocol; no firmware images, bootloader code, or main project sources.
 
-- `/universal/` — current WebUI, supports telemetry v28 and v31.
-- `/a899314/` — WebUI built from commit `a8993141a085beffe82194d90664eb616578605c`.
+- `/universal/` — current WebUI, telemetry v28–v36, application-side pull update with compatible bootloader recovery fallback.
+- `/a899314/` — unchanged WebUI from the reference version.
 
-In GitHub, enable Pages from **Settings → Pages → Deploy from a branch → main → /(root)**. The site URL will be `https://pepega364.github.io/webui/`.
+Site: https://pepega364.github.io/webui/
+
+Deployment: Settings → Pages → Build and deployment → Source → GitHub Actions. A push to `main` runs `.github/workflows/pages.yml`.
